@@ -31,9 +31,9 @@
     </processMetadataValues>
     <processType>Flow</processType>
     <screens>
-        <description>dxg</description>
-        <name>sdfszdgs</name>
-        <label>sdfsz</label>
+        <description>asfa</description>
+        <name>dsfd</name>
+        <label>dsfd</label>
         <locationX>0</locationX>
         <locationY>0</locationY>
         <allowBack>true</allowBack>
@@ -42,6 +42,43 @@
         <connector>
             <targetReference>xbbb</targetReference>
         </connector>
+        <showFooter>true</showFooter>
+        <showHeader>true</showHeader>
+    </screens>
+    <screens>
+        <description>dxgffsef</description>
+        <name>sdfszdgs</name>
+        <label>sdfszff</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>true</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>true</allowPause>
+        <connector>
+            <targetReference>dsfd</targetReference>
+        </connector>
+        <fields>
+            <name>dsfbgf</name>
+            <extensionName>lbpm:flowScript</extensionName>
+            <fieldType>ComponentInstance</fieldType>
+            <inputParameters>
+                <name>script</name>
+                <value>
+                    <stringValue>ffff</stringValue>
+                </value>
+            </inputParameters>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <storeOutputAutomatically>true</storeOutputAutomatically>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
         <showFooter>true</showFooter>
         <showHeader>true</showHeader>
     </screens>
